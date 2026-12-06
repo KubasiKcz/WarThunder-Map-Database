@@ -18,18 +18,18 @@ Open, community-maintained database mapping War Thunder minimap perceptual hashe
 
 ## Coverage Status
 
-- **Seeded hashes:** 98 entries (92 unique map names)
-- **Covered from unique map list:** 89 / 194
+- **Seeded hashes:** 102 entries (93 unique map names)
+- **Covered from unique map list:** 90 / 194
 
 ## Missing Maps
 
-### Ground (8)
+### Ground (7)
 - [ ] Surroundings of Volokolamsk
 - [ ] Arctic. Pier
 - [ ] Arctic. Polar Base
 - [ ] Poland (winter)
 - [ ] Ardennes (winter)
-- [ ] North Holland
+- [x] North Holland
 - [ ] Attica
 - [ ] Darwin Hill
 
